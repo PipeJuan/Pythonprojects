@@ -42,7 +42,7 @@ print(student_grades)
 def init():
     
     def best_bidder(total_bids):
-        print(total_bids)
+        #print(total_bids)
         best_bid = total_bids[0]
 
         for t in total_bids:
