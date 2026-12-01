@@ -1,3 +1,4 @@
+"""
 def init():
 
 
@@ -15,6 +16,26 @@ def init():
 
     names = format_name(f_name,l_name)
     print(names)
+
+if __name__ == "__main__":
+    init()
+
+"""
+
+#Calculator
+
+"""Vamos a practicar la funciones con return
+    haciendo una calculadora"""
+
+# Recoleccion del primer numero 
+# operador
+# resultado 
+# continuación de calculo con resultado anterior o nueva operación 
+
+
+def init():
+    pass
+
 
 if __name__ == "__main__":
     init()
